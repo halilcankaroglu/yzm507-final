@@ -1,0 +1,13 @@
+split,subset,method,n0,n1,accuracy,balanced_accuracy,f1
+val,tüm nesneler,A,313,352,0.696241,0.693953,0.718663
+val,tüm nesneler,B,377,355,0.643443,0.645052,0.655218
+val,ortak GT çekirdekleri,A,38,7,0.533333,0.315789,0
+val,ortak GT çekirdekleri,B,38,7,0.577778,0.342105,0
+val,A–B eşleşen nesneler (ek),A,313,350,0.695324,0.69319,0.717087
+val,A–B eşleşen nesneler (ek),B,313,350,0.702866,0.703373,0.711567
+test,tüm nesneler,A,308,355,0.68175,0.678745,0.70816
+test,tüm nesneler,B,390,359,0.598131,0.60115,0.616561
+test,ortak GT çekirdekleri,A,2,21,0.73913,0.857143,0.833333
+test,ortak GT çekirdekleri,B,2,21,0.608696,0.333333,0.756757
+test,A–B eşleşen nesneler (ek),A,299,354,0.690658,0.687929,0.716292
+test,A–B eşleşen nesneler (ek),B,299,354,0.678407,0.679227,0.692982

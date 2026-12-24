@@ -1,0 +1,9 @@
+split,method,sequence,markers,matched,unmatched_markers,unmatched_objects,excluded_border
+test,A,01,391,308,83,0,0
+test,A,02,400,357,43,4,2
+test,B,01,391,390,1,2,0
+test,B,02,400,361,39,9,2
+val,A,01,384,320,64,0,7
+val,A,02,401,352,49,0,0
+val,B,01,384,384,0,7,7
+val,B,02,401,355,46,0,0

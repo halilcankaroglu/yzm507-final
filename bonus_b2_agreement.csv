@@ -1,0 +1,9 @@
+split,subset,sequence,n,both_correct,only_A,only_B,both_wrong
+val,ortak GT çekirdekleri,01,38,24,0,2,12
+val,ortak GT çekirdekleri,02,7,0,0,0,7
+val,A–B eşleşen nesneler (ek),01,313,203,2,20,88
+val,A–B eşleşen nesneler (ek),02,350,243,13,0,94
+test,ortak GT çekirdekleri,01,2,0,2,0,0
+test,ortak GT çekirdekleri,02,21,14,1,0,6
+test,A–B eşleşen nesneler (ek),01,299,194,2,12,91
+test,A–B eşleşen nesneler (ek),02,354,236,19,1,98
