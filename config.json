@@ -93,5 +93,103 @@
       8,
       8
     ]
+  },
+  "postprocess": {
+    "order": [
+      "close",
+      "fill_holes",
+      "remove_small",
+      "distance_watershed"
+    ],
+    "grid": {
+      "close": [
+        0,
+        5
+      ],
+      "min_area": [
+        50,
+        100,
+        200,
+        300,
+        500,
+        750,
+        1000
+      ],
+      "min_distance": [
+        20,
+        25,
+        30,
+        35,
+        40
+      ]
+    },
+    "distance_sigma": 2,
+    "connectivity": 8,
+    "criterion": "f1",
+    "selection": "doğrulama, yöntem × sekans ortalaması: criterion; eşitlikte diğer ölçüt (F1/MAE), ST Dice, küçük min_area, küçük min_distance",
+    "selected": {
+      "close": 5,
+      "min_area": 750,
+      "min_distance": 35
+    },
+    "provisional": false
+  },
+  "border_rule": "Kare kenarına değen nesneler maske ve sayımda kalır, öznitelik ve sınıflandırmada kullanılmaz (valid=0). A ve B için aynı.",
+  "method_B": {
+    "patch": 256,
+    "batch": 8,
+    "max_epochs": 30,
+    "patience": 5,
+    "lr": 0.001,
+    "threshold": 0.5,
+    "lo": 0,
+    "hi": 255,
+    "torch": "2.14.1+cu130",
+    "device": "cuda",
+    "best_epoch": 7,
+    "val_dice": 0.9613038372358556,
+    "seconds": 272.52
+  },
+  "timing_hardware": {
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "unet_device": "cuda"
+  },
+  "glcm_experiment": {
+    "subset": [
+      [
+        "01",
+        58
+      ],
+      [
+        "01",
+        59
+      ],
+      [
+        "01",
+        84
+      ],
+      [
+        "02",
+        50
+      ],
+      [
+        "02",
+        53
+      ],
+      [
+        "02",
+        73
+      ]
+    ],
+    "levels": [
+      16,
+      32
+    ],
+    "distances": [
+      1,
+      2
+    ],
+    "diagonal_offset": "(d, d)"
   }
 }
