@@ -191,5 +191,108 @@
       2
     ],
     "diagonal_offset": "(d, d)"
+  },
+  "classification": {
+    "rule": "z puanı + en yakın sınıf merkezi, eşitlikte sınıf 0",
+    "D12": {
+      "A": {
+        "source": "D10",
+        "validation_balanced_accuracy": {
+          "D10": 1.0,
+          "D09": 1.0,
+          "D08": 1.0
+        }
+      },
+      "B": {
+        "source": "D10",
+        "validation_balanced_accuracy": {
+          "D10": 1.0,
+          "D09": 1.0,
+          "D08": 0.9375
+        }
+      }
+    },
+    "selected": {
+      "A_cell": {
+        "order": [
+          "homogeneity",
+          "skewness",
+          "min",
+          "kurtosis",
+          "circularity",
+          "axis_ratio",
+          "perimeter",
+          "axis_major",
+          "area",
+          "dissimilarity"
+        ],
+        "independent": 9
+      },
+      "A_frame": {
+        "order": [
+          "homogeneity__mean",
+          "max_probability__median",
+          "median__std",
+          "median__median",
+          "std__std",
+          "max__median",
+          "skewness__mean",
+          "max_probability__std",
+          "correlation__median",
+          "area__std"
+        ],
+        "independent": 33
+      },
+      "B_cell": {
+        "order": [
+          "dissimilarity",
+          "skewness",
+          "kurtosis",
+          "min",
+          "axis_ratio",
+          "circularity",
+          "solidity",
+          "axis_minor",
+          "axis_major",
+          "perimeter"
+        ],
+        "independent": 10
+      },
+      "B_frame": {
+        "order": [
+          "median__std",
+          "homogeneity__median",
+          "std__std",
+          "energy__mean",
+          "skewness__mean",
+          "max__median",
+          "skewness__median",
+          "correlation__mean",
+          "perimeter__std",
+          "kurtosis__median"
+        ],
+        "independent": 34
+      }
+    },
+    "D11": {
+      "A": {
+        "features": [
+          "homogeneity"
+        ],
+        "threshold": 0.5405993964202053,
+        "high_class": 1,
+        "mean0": 0.43721862533842787,
+        "mean1": 0.6439801675019826
+      },
+      "B": {
+        "features": [
+          "dissimilarity"
+        ],
+        "threshold": 1.2400201993484181,
+        "high_class": 0,
+        "mean0": 1.6521778996738024,
+        "mean1": 0.8278624990230341
+      }
+    }
   }
 }
