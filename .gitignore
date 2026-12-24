@@ -1,0 +1,8 @@
+ozel/
+unet/
+data/
+*.zip
+*.tif
+*.pth
+.ipynb_checkpoints/
+__pycache__/

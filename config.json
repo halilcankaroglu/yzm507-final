@@ -1,0 +1,97 @@
+{
+  "seed": 31042,
+  "classes": {
+    "01": 0,
+    "02": 1
+  },
+  "split": {
+    "test": [
+      0,
+      16
+    ],
+    "val": [
+      22,
+      37
+    ],
+    "train": [
+      43,
+      91
+    ],
+    "buffer": [
+      [
+        17,
+        21
+      ],
+      [
+        38,
+        42
+      ]
+    ]
+  },
+  "method_A": {
+    "source": "yzm507-cell-counting, tag test-lock, pipeline D",
+    "intensity": "stretch",
+    "p_lo": 1,
+    "p_hi": 99.8,
+    "filters": [
+      [
+        "gauss",
+        3
+      ]
+    ],
+    "seg": "adaptive",
+    "block": 201,
+    "C": -10,
+    "morph": [
+      [
+        "open",
+        3
+      ],
+      [
+        "close",
+        5
+      ]
+    ],
+    "fill_holes": true,
+    "min_area": 50,
+    "connectivity": 8
+  },
+  "features": {
+    "raw_range": [
+      0,
+      255
+    ],
+    "hist_bins": 256,
+    "glcm_levels": 32,
+    "glcm_distance": 1,
+    "glcm_angles_deg": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "glcm_symmetric": true,
+    "std_ddof": 0,
+    "skew_kurtosis_bias": false,
+    "kurtosis_fisher": true,
+    "perimeter": "skimage.measure.regionprops.perimeter"
+  },
+  "selection": {
+    "effect_ddof": 1,
+    "fisher_eps": 1e-12,
+    "spearman_abs_max": 0.9,
+    "sizes": [
+      10,
+      5,
+      3,
+      1
+    ]
+  },
+  "preprocessing": {
+    "clahe_clipLimit": 2.0,
+    "clahe_tileGridSize": [
+      8,
+      8
+    ]
+  }
+}
